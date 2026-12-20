@@ -1,0 +1,5 @@
+Build status: SOURCE PROJECT GENERATED.
+APK compile status: NOT RUN.
+Device test status: NOT RUN.
+Wake-word implementation: PorcupineManager integrated using built-in JARVIS keyword.
+Required user credentials: Picovoice AccessKey and OpenAI API key.

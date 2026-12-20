@@ -1,0 +1,26 @@
+MOBILE BUILD GUIDE (ANDROID PHONE ONLY)
+=======================================
+
+OPTION A — AndroidIDE:
+1. Install AndroidIDE from its official source / Play Store availability in your region.
+2. Extract BLACK_JARVIS_ANDROID_SOURCE_v2.zip.
+3. Open the extracted project folder in AndroidIDE.
+4. Wait for Gradle sync and install required Android SDK/build tools if prompted.
+5. In project Gradle properties, set:
+   PICOVOICE_ACCESS_KEY=YOUR_PICOVOICE_ACCESS_KEY
+6. Build > Assemble/Build APK.
+7. Install the generated app-debug.apk and grant microphone permission.
+
+OPTION B — GitHub Actions cloud build:
+1. Create a private GitHub repository.
+2. Upload the extracted project files preserving folders.
+3. In repository Settings > Secrets and variables > Actions, add secret:
+   PICOVOICE_ACCESS_KEY = your Picovoice key.
+4. Open Actions > Build BLACK JARVIS APK > Run workflow.
+5. When completed, open the run and download artifact "BLACK-JARVIS-debug-apk".
+
+IMPORTANT:
+- Do not put your OpenAI API key in GitHub or source code. Add it only inside the installed app.
+- Picovoice AccessKey is required for wake word.
+- GitHub account and internet access are required for cloud build.
+- This project has not been compiled or device-tested in this environment. The workflow is provided to perform an actual Android build and report build errors.

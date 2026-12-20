@@ -1,0 +1,1 @@
+JARVIS-inspired voice profile: English pitch 0.78, speech rate 0.90; Tamil pitch 0.88, speech rate 0.92. Uses locally installed Android TTS voices. Exact movie voice is not cloned or bundled. Actual voice depends on the device TTS engine and installed language packs.\n
